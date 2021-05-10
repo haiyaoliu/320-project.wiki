@@ -1,4 +1,5 @@
 ## Description
+The post modal allows the user to create a new recognition post. This pop up modal provides a quick and easy way to choose a peer to recognize, write their recognition, and choose the core values that the person they are recognizing exemplifies.
 
 ## Features
 The PostModal component has many features, which are described below, and explained further in Functionality:
