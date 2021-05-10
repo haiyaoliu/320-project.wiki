@@ -1,4 +1,5 @@
 ## Description
+The Layout component is used to house the necessary files to render and add functionality to the left-hand menu bar and navbar found at the top of the screen on every page in the webapp. The folder itself can be found in src/components/Layout in the directory of the webapp.
 
 ## Features
 
