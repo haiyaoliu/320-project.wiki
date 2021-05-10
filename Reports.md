@@ -1,5 +1,5 @@
 ## Description
-Reports allows a manager to view recognition posts that have been reported by users. The reported posts are displayed in a similar manner to the feed, but also include options for the manager to either approve or deny the report.
+Reports allows a manager to view recognition posts that have been reported by users. The reported posts are displayed in a similar manner to the feed, but also include options for the manager to either approve or deny the report and report info to make this decision.
 
 ## Features
 The reports component has many features, which are described below, and explained further in Functionality:  
