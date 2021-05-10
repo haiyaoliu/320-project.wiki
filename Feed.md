@@ -9,4 +9,10 @@ Details: Returns all the posts with the most recently added post first.
 HTTP Method: GET  
 Description: Display all posts for the provided user email.  
 Details: Returns all the posts for the provided userEmail with the most recently added post first.  
-## How to Use It
+
+## Frontend
+
+## Features
+
+## Functionality
+
