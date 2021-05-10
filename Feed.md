@@ -19,6 +19,38 @@ Details: Returns all the posts with the most recently added post first.
 HTTP Method: GET  
 Description: Display all posts for the provided user email.  
 Details: Returns all the posts for the provided userEmail with the most recently added post first.  
+### feed/displayRecognitions/coreValues
+HTTP Method: GET  
+Description: Display all posts for the provided core value(s).  
+Details: Returns all the posts for the provided values with the most recently added post first.  
+### feed/addReaction/like/:postId
+HTTP Method: PATCH  
+Description: Adds like to the selected post if the user has not reacted yet, and removes their like from the post if they have already reacted.  
+Details: Adds the provided reacterName, which should be the signed in user's email, to the like field in the provided post's Write model if the email is not already in the array and increments likeCount by one. If the email is already in the like array, it removes the provided reacterName from the like field and decreases likeCount by one.  
+### feed/addReaction/celebrate/:postId
+HTTP Method: PATCH  
+Description: Adds celebrate to the selected post if the user has not reacted yet, and removes their celebrate from the post if they have already reacted.  
+Details: Adds the provided reacterName, which should be the signed in user's email, to the celebrate field in the provided post's Write model if the email is not already in the array and increments celebrateCount by one. If the email is already in the celebrate array, it removes the provided reacterName from the celebrate field and decreases celebrateCount by one.  
+### feed/addReaction/support/:postId
+HTTP Method: PATCH  
+Description: Adds support to the selected post if the user has not reacted yet, and removes their support from the post if they have already reacted.  
+Details: Adds the provided reacterName, which should be the signed in user's email, to the support field in the provided post's Write model if the email is not already in the array and increments supportCount by one. If the email is already in the support array, it removes the provided reacterName from the support field and decreases supportCount by one.  
+### feed/addReaction/love/:postId
+HTTP Method: PATCH  
+Description: Adds love to the selected post if the user has not reacted yet, and removes their love from the post if they have already reacted.  
+Details: Adds the provided reacterName, which should be the signed in user's email, to the love field in the provided post's Write model if the email is not already in the array and increments loveCount by one. If the email is already in the love array, it removes the provided reacterName from the love field and decreases loveCount by one.  
+### feed/addReaction/insightful/:postId
+HTTP Method: PATCH  
+Description: Adds insightful to the selected post if the user has not reacted yet, and removes their insightful from the post if they have already reacted.  
+Details: Adds the provided reacterName, which should be the signed in user's email, to the insightful field in the provided post's Write model if the email is not already in the array and increments insightfulCount by one. If the email is already in the insightful array, it removes the provided reacterName from the insightful field and decreases insightfulCount by one.  
+### feed/addReaction/curious/:postId
+HTTP Method: PATCH  
+Description: Adds curious to the selected post if the user has not reacted yet, and removes their curious from the post if they have already reacted.  
+Details: Adds the provided reacterName, which should be the signed in user's email, to the curious field in the provided post's Write model if the email is not already in the array and increments curiousCount by one. If the email is already in the curious array, it removes the provided reacterName from the curious field and decreases curiousCount by one.  
+### reports/writeReport/:postId
+HTTP Method: PATCH  
+Description: Report the selected post. You must provide a report reason supplying the reason for reporting the post.  
+Details: Changes reported field to true and adds the provided reportReason to the Write model for the post.  
 
 ## Frontend
 Feed's frontend is divided into two sections, the Post folder which contains Post.js, and the main folder which contains Feed.js and Feed.css. 
