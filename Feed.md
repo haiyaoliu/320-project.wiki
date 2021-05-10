@@ -1,5 +1,15 @@
 ## Description
 
+## Features
+The feed component has many features, which are described below, and explained further in Functionality:
+* The ability to quickly sort between all recognitions and the signed-in employees specific recognitions, as well as by date
+* The ability to view the post feed in real time, including the reactions, tags, and names of the recognizee and recognizer
+* The ability to react to any post on your feed in real time
+* The ability to report any post on your feed
+
+## Functionality
+The functionality of the feed component has been designed with a user-focus in mind. The feed can be changed to view all or user-specific posts by tapping one of the two buttons in the top left of the feed labeled "All Recognitions" and "My Recognitions" aptly. As well, your feed can be sorted by date by tapping any of the time intervals listed in the top right of the post feed. In order to react, a user simply has to tap one of the emoji-like pills towards the bottom of any post. If a reaction is tapped again, it will unreact that reaction. In order to report a post, the user can tap the exclamation mark in a circle in the top right of a post, fill out their reason, then submit the post. As well, like any page in the webapp, a user can make a post at any time by tapping the "Write a Post" button in the top right of the page. 
+
 ## API
 ### feed/displayRecognitions
 HTTP Method: GET  
@@ -18,14 +28,3 @@ Post.js contains the various elements of each post, including the report button 
 
 ### Feed.js and Feed.css
 Feed.js houses the container for the posts themselves, while the Feed.css contains all the CSS styling used in the feed and in each post.
-
-## Features
-The feed component has many features, which are described below, and explained further in Functionality:
-* The ability to quickly sort between all recognitions and the signed-in employees specific recognitions, as well as by date
-* The ability to view the post feed in real time, including the reactions, tags, and names of the recognizee and recognizer
-* The ability to react to any post on your feed in real time
-* The ability to report any post on your feed
-
-## Functionality
-The functionality of the feed component has been designed with a user-focus in mind. The feed can be changed to view all or user-specific posts by tapping one of the two buttons in the top left of the feed labeled "All Recognitions" and "My Recognitions" aptly. As well, your feed can be sorted by date by tapping any of the time intervals listed in the top right of the post feed. In order to react, a user simply has to tap one of the emoji-like pills towards the bottom of any post. If a reaction is tapped again, it will unreact that reaction. In order to report a post, the user can tap the exclamation mark in a circle in the top right of a post, fill out their reason, then submit the post. As well, like any page in the webapp, a user can make a post at any time by tapping the "Write a Post" button in the top right of the page. 
-
