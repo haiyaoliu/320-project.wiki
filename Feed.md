@@ -1,5 +1,5 @@
 ## Description
-The feed is the main focus of the app. It is a live updating list of all the posts made by employees recognizing their peers. It allows the user to see the most recent posts right at the top of the page and react to these posts. Filtering and reporting are also an options in this component.
+The feed is the main focus of the app. It is a live updating list of all the posts made by employees recognizing their peers. It allows the user to see the most recent posts right at the top of the page and react to these posts. Filtering and reporting are also options in this component.
 
 ## Features
 The feed component has many features, which are described below, and explained further in Functionality:
