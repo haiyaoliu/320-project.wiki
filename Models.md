@@ -16,7 +16,7 @@ legoCharacterUrl: String, url of lego profile picture.
 
 ## Write
 ### Description
-Schema for posts made to recognize their fellow employees.  
+Schema for posts made by users to recognize their fellow employees.  
 ### Fields
 writerID: Number, id of employee writing post.  
 writerName: String, full name of employee writing post.  
