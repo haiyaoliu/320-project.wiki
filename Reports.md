@@ -1,9 +1,14 @@
 ## Description
-Reports allows a manager, who all have admin permissions, to view recognition posts that have been reported by users. The reported posts are displayed in a similar manner to the feed, but also include options for the manager to either approve or deny the report. Approving a report permanently deletes the post from the database and denying a report allows the post to continue being shown in the feed. This decision can be made by referencing the report info provided by the users while making a report.
+Reports allows a manager to view recognition posts that have been reported by users. The reported posts are displayed in a similar manner to the feed, but also include options for the manager to either approve or deny the report.
 
 ## Features
+The reports component has many features, which are described below, and explained further in Functionality:  
+* The ability to view the reported posts in real time, including the tags, and names of the recognizee and recognizer, and the report info
+* The ability to react to approve any of the reports in real time, immediately deleting the post
+* The ability to react to deny any of the reports in real time, immediately removing the reported post from the reported posts
 
 ## Functionality
+Reports allows a manager, who all have admin permissions, to view recognition posts that have been reported by users. The reported posts are displayed in a similar manner to the feed, but also include options for the manager to either approve or deny the report. Clicking on the button to approve a report permanently deletes the post from the database and clicking on the button to deny a report allows the post to continue being shown in the feed. This decision can be made by referencing the report info provided by the users while making a report. Multiple reports on a post are handled by listing all the report reasons that were given by the users reporting the posts. These can be referenced through the bulleted list of report info.
 
 ## API
 ### reports/displayReports
