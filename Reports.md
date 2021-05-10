@@ -1,5 +1,5 @@
 ## Description
-Reports allows a manager, who all have admin permission, to view recognition posts that have been reported by users. The reported posts are displayed in a similar manner to the feed, but also include options for the manager to either approve or deny the report. Approving a report permanently deletes the post from the database and denying a report allows the post to continue being shown in the feed. This decision can be made by referencing the report info provided by the users while making a report.
+Reports allows a manager, who all have admin permissions, to view recognition posts that have been reported by users. The reported posts are displayed in a similar manner to the feed, but also include options for the manager to either approve or deny the report. Approving a report permanently deletes the post from the database and denying a report allows the post to continue being shown in the feed. This decision can be made by referencing the report info provided by the users while making a report.
 
 ## Features
 
