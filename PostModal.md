@@ -19,7 +19,7 @@ Details: Returns the core values of the provided company.
 ### write/getInfo/getCurrentUser
 HTTP Method: POST  
 Description: Receive the provided user's first name, last name, position title, company name, if they are a manager, and employee id.  
-Details: Returns the firstName, lastName, positionTitle, companyName, isManager, and employedId fields of the provided user's User model.  
+Details: Returns the firstName, lastName, positionTitle, companyName, isManager, and employedId fields of the provided email's User model.  
 ### write/getInfo/getPeerList
 HTTP Method: GET  
 Description: Display all the employees in the company's first name, last name, position title, company name, employee id, and the lego profile picture url.  
