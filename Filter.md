@@ -22,3 +22,4 @@ Description: Display all posts for the provided core value(s).
 Details: Returns all the posts for the provided values with the most recently added post first.  
 
 ## Frontend
+The filter component consists of two main folders, the Filter folder which contains Filter.js, and the FilterFeed folder, which contains FilterFeed.js and FilterFeed.css, as well as the sub-foldr FilterPost which contains FilterPost.js.
