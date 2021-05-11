@@ -14,7 +14,7 @@ The functionality of the MyData component is designed to provide the user with t
 ### feed/myData
 HTTP Method: POST  
 Description: Receive the provided user's tally of the number of times they received each core value in recognitions.  
-Details: Returns a JSON of all the core values of the company and the number of times the provided userEmail received them in recognitions.  
+Details: Returns all the core values of the company and the number of times the provided userEmail received them in recognitions.  
 ### write/getInfo/getCurrentUser
 HTTP Method: POST  
 Description: Receive the provided user's first name, last name, position title, company name, if they are a manager, and employee id.  
