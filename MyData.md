@@ -1,5 +1,5 @@
 ## Description
-
+MyData allows a user to view a tally of the core value recognitions they have received. It also allows any user to download their own personal data and recognitions, and a manager to download the data of all the users in the company.
 
 ## Features
 The MyData component has a handful of useful features for both normal employees and managers alike:
@@ -13,7 +13,7 @@ The functionality of the MyData component is designed to provide the user with t
 ## API
 ### feed/myData
 HTTP Method: POST  
-Description: Receive the provided user's count of the number of times they received each core value in recognitions.  
+Description: Receive the provided user's tally of the number of times they received each core value in recognitions.  
 Details: Returns a JSON of all the core values of the company and the number of times the provided userEmail received them in recognitions.  
 ### write/getInfo/getCurrentUser
 HTTP Method: POST  
