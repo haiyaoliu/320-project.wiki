@@ -1,5 +1,5 @@
 ## Description
-
+Filter allows the user to specify which recognition posts they would like to view in the feed. They can filter by My Recognitions, Core Values, and Date. The core values are those of the company and date can be in a range of Past Day, Past Week, Past Month, Past Year, and All Time.
 
 ## Features
 
