@@ -11,7 +11,7 @@
 ### feed/displayRecognitions/dashboardFilter  
 HTTP Method: POST  
 Description: Display all posts for the provided user email, core value(s), or date range.  
-Details: Returns all the posts for the provided userEmail, or provided values which are either core value(s) or a date range with the most recently added post first.  
+Details: Returns all the posts for the provided userEmail, or all the posts for the provided values which are either core value(s) or a date range with the most recently added post first.  
 ### feed/displayRecognitions/myRecognition
 HTTP Method: POST  
 Description: Display all posts for the provided user email.  
