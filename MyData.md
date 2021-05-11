@@ -29,3 +29,10 @@ Description: Display all posts for the provided user email.
 Details: Returns all the posts for the provided userEmail with the most recently added post first.  
 
 ## Frontend
+The frontend for MyData is divided into two main sections, which are the main folder with MyData.js, EmployeeData.js, and MyData.css, as well as the Tally folder, which has Tally.js. 
+
+### MyData.js/EmployeeData.js & MyData.css
+MyData.js contains all the integration and visual elements of the My Data page, and likewise EmployeeData.js contains the integration and visual elements of the Employee Data page. This includes both the header, as well as the download button(s) in the top left of the page. MyData.css contains all the CSS styling used in the MyData.js and EmployeeData.js files.
+
+### Tally.js
+Tally.js contains the integration and visual elements of the tally circles seen in either the My Data or Employee Data pages. It uses react-circular-progressbar to create the tally circles.
